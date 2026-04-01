@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BloomWell — Your personal women's health and wellness companion" />
+  <title>BloomWell — Bloom Into Your Best Self</title>
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS.js — Animate On Scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- App styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="BloomWell home">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="4" fill="var(--accent-pink)" />
+          <ellipse cx="14" cy="6" rx="3" ry="5" fill="var(--color-primary)" opacity="0.85" />
+          <ellipse cx="14" cy="22" rx="3" ry="5" fill="var(--color-primary)" opacity="0.85" />
+          <ellipse cx="6" cy="14" rx="5" ry="3" fill="var(--color-secondary)" opacity="0.85" />
+          <ellipse cx="22" cy="14" rx="5" ry="3" fill="var(--color-secondary)" opacity="0.85" />
+          <ellipse cx="8.5" cy="8.5" rx="3" ry="5" fill="var(--color-accent)" opacity="0.75" transform="rotate(-45 8.5 8.5)" />
+          <ellipse cx="19.5" cy="8.5" rx="3" ry="5" fill="var(--color-accent)" opacity="0.75" transform="rotate(45 19.5 8.5)" />
+          <ellipse cx="8.5" cy="19.5" rx="3" ry="5" fill="var(--color-accent)" opacity="0.75" transform="rotate(45 8.5 19.5)" />
+          <ellipse cx="19.5" cy="19.5" rx="3" ry="5" fill="var(--color-accent)" opacity="0.75" transform="rotate(-45 19.5 19.5)" />
+        </svg>
+        <span class="logo-text">BloomWell</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#physical-health" class="nav-link">Physical</a></li>
+        <li><a href="#mental-wellness" class="nav-link">Mental</a></li>
+        <li><a href="#hormonal-health" class="nav-link">Hormonal</a></li>
+        <li><a href="#tracker" class="nav-link">Tracker</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode" aria-pressed="false">
+          <i class="fa-solid fa-sun" aria-hidden="true"></i>
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links-mobile">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile nav drawer -->
+    <ul class="nav-links-mobile" id="nav-links-mobile" role="list" aria-hidden="true">
+      <li><a href="#physical-health" class="nav-link">Physical Health</a></li>
+      <li><a href="#mental-wellness" class="nav-link">Mental Wellness</a></li>
+      <li><a href="#hormonal-health" class="nav-link">Hormonal Health</a></li>
+      <li><a href="#tracker" class="nav-link">Daily Tracker</a></li>
+      <li><a href="#daily-update" class="nav-link">Daily Update</a></li>
+      <li><a href="#blog" class="nav-link">Blog</a></li>
+    </ul>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-circles" aria-hidden="true">
+        <span class="hero-circle hero-circle--1"></span>
+        <span class="hero-circle hero-circle--2"></span>
+        <span class="hero-circle hero-circle--3"></span>
+      </div>
+
+      <div class="hero-content">
+        <h1 id="hero-heading" class="hero-headline">
+          Bloom Into Your<br /><span class="gradient-text">Best Self</span>
+        </h1>
+        <p class="hero-subtext">
+          Your all-in-one wellness companion — track habits, explore health tips,
+          and nurture your mind and body every single day.
+        </p>
+        <div class="hero-ctas">
+          <a href="#tracker" class="btn btn--primary">Start Tracking</a>
+          <a href="#physical-health" class="btn btn--outline">Explore Tips</a>
+        </div>
+
+        <div class="hero-cards" aria-hidden="true">
+          <div class="hero-card">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <span>Heart Health</span>
+          </div>
+          <div class="hero-card">
+            <i class="fa-solid fa-brain"></i>
+            <span>Mental Clarity</span>
+          </div>
+          <div class="hero-card">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Natural Balance</span>
+          </div>
+        </div>
+
+        <div class="hero-stats" role="list" aria-label="App statistics">
+          <div class="hero-stat" role="listitem">
+            <strong>50K+</strong>
+            <span>Women</span>
+          </div>
+          <div class="hero-stat" role="listitem">
+            <strong>200+</strong>
+            <span>Tips</span>
+          </div>
+          <div class="hero-stat" role="listitem">
+            <strong>98%</strong>
+            <span>Feel Better</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PHYSICAL HEALTH ===== -->
+    <section id="physical-health" aria-labelledby="physical-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="physical-heading" class="section-title">Physical Health</h2>
+        <p class="section-subtitle">Build strength, nourish your body, and rest well.</p>
+        <div class="flip-cards-grid" id="flipCardsGrid" role="list" aria-label="Physical health topics">
+
+          <!-- Fitness -->
+          <div class="flip-card" role="listitem">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <i class="fa-solid fa-dumbbell flip-card-icon" aria-hidden="true"></i>
+                <h3 class="flip-card-title">Fitness</h3>
+                <p class="flip-card-tagline">Move your body, lift your spirit</p>
+              </div>
+              <div class="flip-card-back">
+                <h3 class="flip-card-back-title">Fitness Tips</h3>
+                <ul class="flip-card-tips">
+                  <li>Aim for 150 min moderate cardio/week</li>
+                  <li>Include 2 strength sessions weekly</li>
+                  <li>Stretch for 10 min after workouts</li>
+                  <li>Try yoga or pilates for flexibility</li>
+                  <li>Walk 8,000–10,000 steps daily</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nutrition -->
+          <div class="flip-card" role="listitem">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <i class="fa-solid fa-apple-whole flip-card-icon" aria-hidden="true"></i>
+                <h3 class="flip-card-title">Nutrition</h3>
+                <p class="flip-card-tagline">Fuel your body with intention</p>
+              </div>
+              <div class="flip-card-back">
+                <h3 class="flip-card-back-title">Nutrition Tips</h3>
+                <ul class="flip-card-tips">
+                  <li>Fill half your plate with vegetables</li>
+                  <li>Choose whole grains over refined carbs</li>
+                  <li>Include protein in every meal</li>
+                  <li>Limit added sugars and processed foods</li>
+                  <li>Stay hydrated — drink water before meals</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sleep -->
+          <div class="flip-card" role="listitem">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <i class="fa-solid fa-moon flip-card-icon" aria-hidden="true"></i>
+                <h3 class="flip-card-title">Sleep</h3>
+                <p class="flip-card-tagline">Rest is your superpower</p>
+              </div>
+              <div class="flip-card-back">
+                <h3 class="flip-card-back-title">Sleep Tips</h3>
+                <ul class="flip-card-tips">
+                  <li>Aim for 7–9 hours of quality sleep</li>
+                  <li>Keep a consistent sleep/wake schedule</li>
+                  <li>Avoid screens 1 hour before bed</li>
+                  <li>Create a cool, dark sleep environment</li>
+                  <li>Try a calming bedtime routine</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hydration -->
+          <div class="flip-card" role="listitem">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <i class="fa-solid fa-droplet flip-card-icon" aria-hidden="true"></i>
+                <h3 class="flip-card-title">Hydration</h3>
+                <p class="flip-card-tagline">Water is life — drink more of it</p>
+              </div>
+              <div class="flip-card-back">
+                <h3 class="flip-card-back-title">Hydration Tips</h3>
+                <ul class="flip-card-tips">
+                  <li>Drink 8 glasses (2L) of water daily</li>
+                  <li>Start your morning with a glass of water</li>
+                  <li>Eat water-rich foods like cucumber and melon</li>
+                  <li>Limit caffeine and alcohol intake</li>
+                  <li>Carry a reusable water bottle everywhere</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENTAL WELLNESS ===== -->
+    <section id="mental-wellness" aria-labelledby="mental-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="mental-heading" class="section-title">Mental Wellness</h2>
+        <p class="section-subtitle">Breathe, reflect, and find your calm.</p>
+        <div class="mental-grid">
+          <!-- Breathing exercise — Task 5.1 -->
+          <div class="breathing-panel" id="breathingPanel">
+            <h3 class="breathing-title">Breathing Exercise</h3>
+            <div class="breathing-circle" id="breathingCircle" aria-hidden="true"></div>
+            <p class="breath-phase" id="breathPhase">Press Start</p>
+            <button class="breath-btn" id="breathBtn" aria-label="Start breathing exercise">Start</button>
+          </div>
+          <!-- Accordion FAQ — Task 5.2 -->
+          <div class="accordion-panel" id="accordionPanel">
+            <h3 class="accordion-heading">Mental Wellness FAQ</h3>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-1">
+                <span>How does stress affect women's health?</span>
+                <i class="fa-solid fa-chevron-down accordion-chevron" aria-hidden="true"></i>
+              </button>
+              <div class="accordion-content" id="faq-1" role="region">
+                <p class="accordion-answer">Chronic stress disrupts hormonal balance, affecting your menstrual cycle, sleep, digestion, and immune function. Managing stress through mindfulness, exercise, and adequate rest is essential for overall wellbeing.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-2">
+                <span>What are the best foods for hormonal balance?</span>
+                <i class="fa-solid fa-chevron-down accordion-chevron" aria-hidden="true"></i>
+              </button>
+              <div class="accordion-content" id="faq-2" role="region">
+                <p class="accordion-answer">Focus on whole foods rich in fiber, healthy fats (avocado, nuts, olive oil), and phytoestrogens (flaxseeds, soy). Reduce processed foods, refined sugars, and excessive caffeine which can disrupt hormone levels.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-3">
+                <span>How much sleep do women actually need?</span>
+                <i class="fa-solid fa-chevron-down accordion-chevron" aria-hidden="true"></i>
+              </button>
+              <div class="accordion-content" id="faq-3" role="region">
+                <p class="accordion-answer">Most women need 7–9 hours of quality sleep per night. Sleep needs can vary throughout the menstrual cycle — many women need more sleep in the luteal phase (days 15–28). Prioritize consistent sleep and wake times.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-trigger" aria-expanded="false" aria-controls="faq-4">
+                <span>Can exercise help with PMS symptoms?</span>
+                <i class="fa-solid fa-chevron-down accordion-chevron" aria-hidden="true"></i>
+              </button>
+              <div class="accordion-content" id="faq-4" role="region">
+                <p class="accordion-answer">Yes! Regular aerobic exercise reduces PMS symptoms by releasing endorphins, improving mood, and reducing bloating. Aim for 30 minutes of moderate exercise most days, and consider gentle yoga or walking during your period.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HORMONAL HEALTH ===== -->
+    <section id="hormonal-health" aria-labelledby="hormonal-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="hormonal-heading" class="section-title">Hormonal &amp; Women's Health</h2>
+        <p class="section-subtitle">Knowledge is power — understand your body.</p>
+        <!-- Tabs — Task 6 -->
+        <div class="tabs-wrapper" id="hormonalTabs" role="tablist" aria-label="Women's health topics">
+          <button class="tab-btn" id="tab-btn-menstrual" role="tab" aria-selected="true" aria-controls="panel-menstrual" data-tab="menstrual">
+            <i class="fa-solid fa-circle-dot" aria-hidden="true"></i> Menstrual Health
+          </button>
+          <button class="tab-btn" id="tab-btn-pcos" role="tab" aria-selected="false" aria-controls="panel-pcos" data-tab="pcos">
+            <i class="fa-solid fa-ribbon" aria-hidden="true"></i> PCOS Awareness
+          </button>
+          <button class="tab-btn" id="tab-btn-pregnancy" role="tab" aria-selected="false" aria-controls="panel-pregnancy" data-tab="pregnancy">
+            <i class="fa-solid fa-baby" aria-hidden="true"></i> Pregnancy &amp; Fertility
+          </button>
+          <button class="tab-btn" id="tab-btn-menopause" role="tab" aria-selected="false" aria-controls="panel-menopause" data-tab="menopause">
+            <i class="fa-solid fa-sun" aria-hidden="true"></i> Menopause
+          </button>
+        </div>
+        <div class="tab-panels" id="hormonalPanels">
+          <div id="panel-menstrual" role="tabpanel" aria-labelledby="tab-btn-menstrual" class="tab-panel">
+            <i class="fa-solid fa-circle-dot tab-panel-icon" aria-hidden="true"></i>
+            <h3 class="tab-panel-heading">Menstrual Health</h3>
+            <p class="tab-panel-desc">Understanding your menstrual cycle is key to overall health. Track patterns, manage symptoms, and listen to your body.</p>
+            <ul class="tab-panel-tips">
+              <li>Track your cycle with an app or journal</li>
+              <li>Note energy and mood changes throughout the month</li>
+              <li>Eat iron-rich foods during your period</li>
+              <li>Use heat therapy for cramps</li>
+              <li>Consult a doctor if cycles are irregular</li>
+            </ul>
+          </div>
+          <div id="panel-pcos" role="tabpanel" aria-labelledby="tab-btn-pcos" class="tab-panel" hidden>
+            <i class="fa-solid fa-ribbon tab-panel-icon" aria-hidden="true"></i>
+            <h3 class="tab-panel-heading">PCOS Awareness</h3>
+            <p class="tab-panel-desc">Polycystic Ovary Syndrome affects 1 in 10 women. Early awareness and lifestyle changes can significantly improve quality of life.</p>
+            <ul class="tab-panel-tips">
+              <li>Maintain a low-glycaemic diet</li>
+              <li>Exercise regularly to improve insulin sensitivity</li>
+              <li>Manage stress through mindfulness</li>
+              <li>Get regular hormonal blood tests</li>
+              <li>Work with an endocrinologist if needed</li>
+            </ul>
+          </div>
+          <div id="panel-pregnancy" role="tabpanel" aria-labelledby="tab-btn-pregnancy" class="tab-panel" hidden>
+            <i class="fa-solid fa-baby tab-panel-icon" aria-hidden="true"></i>
+            <h3 class="tab-panel-heading">Pregnancy &amp; Fertility</h3>
+            <p class="tab-panel-desc">Whether planning for pregnancy or supporting fertility, nutrition and lifestyle play a crucial role in reproductive health.</p>
+            <ul class="tab-panel-tips">
+              <li>Start folic acid supplementation early</li>
+              <li>Maintain a healthy weight</li>
+              <li>Avoid alcohol and smoking</li>
+              <li>Track ovulation for family planning</li>
+              <li>Reduce stress and prioritize sleep</li>
+            </ul>
+          </div>
+          <div id="panel-menopause" role="tabpanel" aria-labelledby="tab-btn-menopause" class="tab-panel" hidden>
+            <i class="fa-solid fa-sun tab-panel-icon" aria-hidden="true"></i>
+            <h3 class="tab-panel-heading">Menopause</h3>
+            <p class="tab-panel-desc">Menopause is a natural life transition. Understanding symptoms and making proactive lifestyle choices can ease this journey.</p>
+            <ul class="tab-panel-tips">
+              <li>Increase calcium and vitamin D intake</li>
+              <li>Do weight-bearing exercise for bone health</li>
+              <li>Manage hot flashes with breathable clothing</li>
+              <li>Consider HRT with your doctor's guidance</li>
+              <li>Stay socially connected and mentally active</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DAILY WELLNESS TRACKER ===== -->
+    <section id="tracker" aria-labelledby="tracker-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="tracker-heading" class="section-title">Daily Wellness Tracker</h2>
+        <p class="section-subtitle">Small habits, big results — track your day.</p>
+        <!-- Tracker grid + canvas score — Task 7 -->
+        <div class="tracker-layout" id="trackerLayout">
+
+          <!-- 2x2 tracker grid -->
+          <div class="tracker-grid">
+
+            <!-- Water card -->
+            <div class="tracker-card">
+              <h3 class="tracker-card-title">
+                <i class="fa-solid fa-droplet" aria-hidden="true"></i> Water
+              </h3>
+              <p class="tracker-card-hint">Tap each glass as you drink</p>
+              <div class="water-glasses" role="group" aria-label="Water intake tracker">
+                <button class="glass-btn" id="glass-0" aria-label="Glass 1" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-1" aria-label="Glass 2" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-2" aria-label="Glass 3" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-3" aria-label="Glass 4" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-4" aria-label="Glass 5" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-5" aria-label="Glass 6" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-6" aria-label="Glass 7" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+                <button class="glass-btn" id="glass-7" aria-label="Glass 8" aria-pressed="false" type="button">
+                  <i class="fa-solid fa-glass-water" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Mood card -->
+            <div class="tracker-card">
+              <h3 class="tracker-card-title">
+                <i class="fa-solid fa-face-smile" aria-hidden="true"></i> Mood
+              </h3>
+              <p class="tracker-card-hint">How are you feeling today?</p>
+              <div class="mood-buttons" role="group" aria-label="Mood tracker">
+                <button class="mood-btn" data-mood="0" aria-label="Mood: Very sad" aria-pressed="false" type="button">&#x1F622;</button>
+                <button class="mood-btn" data-mood="1" aria-label="Mood: Sad" aria-pressed="false" type="button">&#x1F615;</button>
+                <button class="mood-btn" data-mood="2" aria-label="Mood: Neutral" aria-pressed="false" type="button">&#x1F610;</button>
+                <button class="mood-btn" data-mood="3" aria-label="Mood: Good" aria-pressed="false" type="button">&#x1F642;</button>
+                <button class="mood-btn" data-mood="4" aria-label="Mood: Happy" aria-pressed="false" type="button">&#x1F60A;</button>
+                <button class="mood-btn" data-mood="5" aria-label="Mood: Very happy" aria-pressed="false" type="button">&#x1F604;</button>
+              </div>
+            </div>
+
+            <!-- Exercise card -->
+            <div class="tracker-card">
+              <h3 class="tracker-card-title">
+                <i class="fa-solid fa-dumbbell" aria-hidden="true"></i> Exercise
+              </h3>
+              <p class="tracker-card-hint">Check off what you have done</p>
+              <ul class="exercise-list" role="list">
+                <li class="exercise-item">
+                  <input type="checkbox" id="exercise-0" name="exercise" />
+                  <label for="exercise-0">Morning Stretch</label>
+                </li>
+                <li class="exercise-item">
+                  <input type="checkbox" id="exercise-1" name="exercise" />
+                  <label for="exercise-1">Cardio</label>
+                </li>
+                <li class="exercise-item">
+                  <input type="checkbox" id="exercise-2" name="exercise" />
+                  <label for="exercise-2">Strength Training</label>
+                </li>
+                <li class="exercise-item">
+                  <input type="checkbox" id="exercise-3" name="exercise" />
+                  <label for="exercise-3">Yoga / Pilates</label>
+                </li>
+                <li class="exercise-item">
+                  <input type="checkbox" id="exercise-4" name="exercise" />
+                  <label for="exercise-4">Evening Walk</label>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Sleep card -->
+            <div class="tracker-card">
+              <h3 class="tracker-card-title">
+                <i class="fa-solid fa-moon" aria-hidden="true"></i> Sleep
+              </h3>
+              <p class="tracker-card-hint">How many hours did you sleep?</p>
+              <div class="sleep-control">
+                <div class="sleep-value-row">
+                  <span class="sleep-label">Hours slept:</span>
+                  <span class="sleep-value-display" id="sleepValue">7</span>
+                </div>
+                <input
+                  type="range"
+                  id="sleepRange"
+                  class="sleep-range"
+                  min="4"
+                  max="12"
+                  step="0.5"
+                  value="7"
+                  aria-label="Sleep hours"
+                  aria-valuemin="4"
+                  aria-valuemax="12"
+                  aria-valuenow="7"
+                />
+                <div class="sleep-range-labels" aria-hidden="true">
+                  <span>4h</span>
+                  <span>8h</span>
+                  <span>12h</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Wellness score panel -->
+          <div class="score-panel">
+            <h3 class="tracker-card-title">Wellness Score</h3>
+            <p class="tracker-card-hint">Your daily wellness at a glance</p>
+            <canvas id="wellnessCanvas" width="200" height="200" aria-label="Wellness score ring chart">
+              Your browser does not support the canvas element. See your score below.
+            </canvas>
+            <div class="score-number" id="wellnessScore" aria-live="polite" aria-label="Wellness score">0</div>
+            <p class="score-label">out of 100</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DAILY WELLNESS UPDATE ===== -->
+    <section id="daily-update" aria-labelledby="daily-update-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="daily-update-heading" class="section-title">Daily Wellness Update</h2>
+        <p class="section-subtitle">Fresh tips every day, just for you.</p>
+        <!-- Rotating content cards + streak — Task 9 -->
+        <div class="daily-update-grid" id="dailyUpdateGrid" role="list" aria-label="Daily wellness tips"></div>
+        <div class="streak-display" id="streakDisplay" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===== QUOTES CAROUSEL ===== -->
+    <section id="quotes" aria-labelledby="quotes-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="quotes-heading" class="section-title">Words of Wisdom</h2>
+        <!-- Carousel — Task 10 -->
+        <div class="carousel" id="quotesCarousel" aria-roledescription="carousel" aria-label="Inspirational quotes">
+          <div class="carousel-track" id="carouselTrack" aria-live="polite"></div>
+          <div class="carousel-controls">
+            <button class="carousel-btn carousel-btn--prev" id="carouselPrev" aria-label="Previous quote">
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Quote navigation"></div>
+            <button class="carousel-btn carousel-btn--next" id="carouselNext" aria-label="Next quote">
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BLOG / RESOURCES ===== -->
+    <section id="blog" aria-labelledby="blog-heading" data-aos="fade-up">
+      <div class="section-container">
+        <h2 id="blog-heading" class="section-title">Blog &amp; Resources</h2>
+        <p class="section-subtitle">Curated reads to support your wellness journey.</p>
+        <!-- Blog cards — Task 11 -->
+        <div class="blog-grid" id="blogGrid" role="list" aria-label="Blog articles"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== CHATBOT ===== -->
+  <div id="chatbot" aria-label="Wellness chatbot" role="complementary">
+    <!-- FAB + chat panel — Task 12 -->
+    <button class="chatbot-fab" id="chatbotFab" aria-label="Open wellness chatbot" aria-expanded="false" aria-controls="chatPanel">
+      <i class="fa-solid fa-comment-medical" aria-hidden="true"></i>
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-modal="true" aria-label="BloomWell Chat" hidden>
+      <div class="chat-header">
+        <span class="chat-title">BloomWell Assistant</span>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="chat-messages" id="chatMessages" aria-live="polite" aria-relevant="additions"></div>
+      <div class="chat-input-row">
+        <textarea class="chat-input" id="chatInput" placeholder="Ask me anything…" rows="1" aria-label="Type your message"></textarea>
+        <button class="chat-send" id="chatSend" aria-label="Send message" disabled>
+          <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" role="contentinfo">
+    <!-- 4-column grid — Task 13 -->
+    <div class="footer-grid" id="footerGrid"></div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="footerYear"></span> BloomWell. Made with <i class="fa-solid fa-heart" aria-hidden="true"></i> for women everywhere.</p>
+    </div>
+  </footer>
+
+  <!-- AOS.js -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- App script -->
+  <script src="app.js"></script>
+</body>
+</html>
